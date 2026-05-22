@@ -1,0 +1,28 @@
+    
+TH2 – Cấu trúc đồng bộ
+
+Sử dụng một cấu trúc đồng bộ hóa (semaphore, monitor, ...) để xây dựng chương trình đa luồng, thực hiện theo yêu cầu sau:
+
+1. Khai báo một cấu trúc dữ liệu chia sẻ A (mảng, danh sách liên kết, ngăn xếp, hàng đợi, cây, tập, bảng csdl, ...)
+   chứa N > 100 phần tử (kiểu số nguyên, số thực, ký tự, ...), được khởi tạo rỗng.
+
+2. Tạo ra k ≥ 1 luồng sinh dữ liệu:
+   cứ sau một khoảng thời gian ngẫu nhiên sẽ sinh ra giá trị ngẫu nhiên và GHI giá trị đó vào A.
+   Nếu ghi thành công, luồng ghi đó sẽ ra màn hình thông báo theo cú pháp:
+   "P_i: <Giá trị vừa ghi> - <Thời gian>"
+
+3. Tạo ra n ≥ 1 luồng xử lý dữ liệu:
+   cứ sau một khoảng thời gian ngẫu nhiên sẽ ĐỌC và KO XÓA một giá trị trong A
+   và thực hiện một nhiệm vụ tự định nghĩa.
+   Sau đó, luồng đọc này in thông báo ra màn hình theo cú pháp:
+   "C_i: <Giá trị> - <Kết quả xử lý> - <Thời gian>"
+
+4. Cho k + l luồng này chạy vô hạn và quan sát chương trình chạy.
+
+5. Đưa mã nguồn chương trình lên kho, đặt tên thư mục theo cú pháp:
+   STT_MSV_HoTen_ThucHanh2
+
+Lưu ý:
+- Mỗi sinh viên chấm bài 1 lần
+- Bài làm của sinh viên phải độc lập và không giống nhau
+- Nếu phát hiện 2 bài giống nhau, cả 2 bài đều được -10 điểm

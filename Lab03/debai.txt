@@ -1,0 +1,9 @@
+TH3: Socket
+
+Xây dựng chương trình phân tán sử dụng Socket trên UDP/TCP. Chương trình gồm một tiến trình server và một hoặc nhiều tiến trình client thực hiện các nhiệm vụ sau:
+
+Mỗi tiến trình client sinh ra một mảng A chứa N phần tử (kiểu số nguyên, số thực, ký tự, …) được sinh ra ngẫu nhiên (N > 100).
+Tiến trình client gửi A cho tiến trình server, các phần tử trong A được phân tích nhau bằng một số ký tự trùng.
+Tiến trình server sau khi nhận được yêu cầu (mảng A) từ một client, sẽ thực hiện một nhiệm vụ tự định nghĩa, sau đó trả về kết quả cho tiến trình client tương ứng.
+Tiến trình client, khi nhận được kết quả, sẽ hiển thị kết quả ra màn hình.
+Đưa mã nguồn chương trình lên kho, đặt tên thư mục theo cú pháp:
